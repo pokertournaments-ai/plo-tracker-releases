@@ -1,6 +1,6 @@
 {
-  "version": "0.24.1",
+  "version": "0.25.0",
   "url": "https://raw.githubusercontent.com/pokertournaments-ai/plo-tracker-releases/main/PLO-Team-Norge-Tracker.zip",
-  "sha256": "0acef953f185f89a8d08d133c94e08923b0780ab7eb59823ab13453833fe8d1d",
-  "notes": "Retter feil der lagkoden ble godtatt men låseskjermen ble stående."
+  "sha256": "9d06cfd7fb3bbb2a7850b22506dbe800b916cd96599b29708dd8ab10bf101019",
+  "notes": "Automatisk import: trackeren henter nye hand histories fra Nedlastinger (og andre mapper du velger) hver gang den starter."
 }

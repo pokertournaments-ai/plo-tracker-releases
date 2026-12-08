@@ -1,6 +1,6 @@
 {
-  "version": "0.24.0",
+  "version": "0.24.1",
   "url": "https://raw.githubusercontent.com/pokertournaments-ai/plo-tracker-releases/main/PLO-Team-Norge-Tracker.zip",
-  "sha256": "f6017d14352798c9727a74b3bc6963aa54044462f70615219c7357ffbd971295",
-  "notes": "Lagkode ved første oppstart, og automatisk oppdatering fra GitHub."
+  "sha256": "0acef953f185f89a8d08d133c94e08923b0780ab7eb59823ab13453833fe8d1d",
+  "notes": "Retter feil der lagkoden ble godtatt men låseskjermen ble stående."
 }

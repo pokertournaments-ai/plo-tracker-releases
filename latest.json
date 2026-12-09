@@ -1,6 +1,6 @@
 {
-  "version": "0.25.3",
+  "version": "0.25.4",
   "url": "https://raw.githubusercontent.com/pokertournaments-ai/plo-tracker-releases/main/PLO-Team-Norge-Tracker.zip",
-  "sha256": "61af8240aa94f00a39475e1e40b0af4627697af7d6330f24d7170a9cd90a189f",
-  "notes": "Markerte hender: skjermbilder fra historikken i GG og CoinPoker kjennes igjen, også når ett kort er lest feil."
+  "sha256": "bc23112e4e27af8dd181e94c0e14cae397c01282e252e37b614df69c42174c5f",
+  "notes": "Oppdateringen lukker det gamle programmet selv og starter det nye automatisk."
 }

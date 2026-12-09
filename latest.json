@@ -1,6 +1,6 @@
 {
-  "version": "0.26.1",
+  "version": "0.27.0",
   "url": "https://raw.githubusercontent.com/pokertournaments-ai/plo-tracker-releases/main/PLO-Team-Norge-Tracker.zip",
-  "sha256": "eaab83a405033d851e167239464feee749dca8d5ea256a7e90d9864b61fe6b32",
-  "notes": "Spot-analyse: tydeligere kolonner i kjennetegn-tabellen (andel av hendene, frekvens med/uten, endring i prosentpoeng)."
+  "sha256": "475fd539b1de24b741014ca6525c40050bee647b03a795deab680e4bf5a62ce5",
+  "notes": "Spot-analyse: Claude kan telle hender med filter (f.eks. flush uten A♠ med J og offsuit 9) og svarer med ekte tall på spørsmål om kombinasjoner."
 }

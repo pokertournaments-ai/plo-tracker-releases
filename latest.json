@@ -1,6 +1,6 @@
 {
-  "version": "0.25.4",
+  "version": "0.26.0",
   "url": "https://raw.githubusercontent.com/pokertournaments-ai/plo-tracker-releases/main/PLO-Team-Norge-Tracker.zip",
-  "sha256": "bc23112e4e27af8dd181e94c0e14cae397c01282e252e37b614df69c42174c5f",
-  "notes": "Oppdateringen lukker det gamle programmet selv og starter det nye automatisk."
+  "sha256": "87d4cbc72d0b77d7da4ccbd63d23013f264ee73cf1dda2d8b5c73a066ddb476b",
+  "notes": "Spot-analyse: flushene deles etter høyeste kort i fargen, og en tabell viser hvilke kjennetegn som endrer strategien. Claude lager korte huskeregler fra tallene."
 }

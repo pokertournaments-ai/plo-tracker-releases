@@ -1,6 +1,6 @@
 {
-  "version": "0.27.1",
+  "version": "0.27.2",
   "url": "https://raw.githubusercontent.com/pokertournaments-ai/plo-tracker-releases/main/PLO-Team-Norge-Tracker.zip",
-  "sha256": "02099a8dc460b2b3e8a153e26d29c83f75c54f288b2c58f98f73383fa7a85b51",
-  "notes": "Replay: potten i midten viser potten ved starten av streeten; innsatsene legges til først på neste street."
+  "sha256": "fc7cae798bc7085960b206103547ac3e114cf14b0d784e14c470cd8e4e035263",
+  "notes": "Nytt filter øverst: Spillere (2–7), antall spillere ved bordet i hånden."
 }

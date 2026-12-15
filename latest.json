@@ -1,6 +1,6 @@
 {
-  "version": "0.27.2",
+  "version": "0.28.0",
   "url": "https://raw.githubusercontent.com/pokertournaments-ai/plo-tracker-releases/main/PLO-Team-Norge-Tracker.zip",
-  "sha256": "fc7cae798bc7085960b206103547ac3e114cf14b0d784e14c470cd8e4e035263",
-  "notes": "Nytt filter øverst: Spillere (2–7), antall spillere ved bordet i hånden."
+  "sha256": "5565ab20fa59f977ba0a42818b24a6c4b9eb8da4c450a80843ebf11e211166d1",
+  "notes": "Fra/Til-filteret har fått klokkeslett, så du kan filtrere hender og resultater på dato og tid."
 }
